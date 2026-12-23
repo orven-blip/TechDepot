@@ -1,4 +1,5 @@
 Catálogo web para Tech Depot
+
 Catálogo comercial con integración a WhatsApp, desarrollado durante mi práctica profesional. Este repositorio contiene solo recursos (CSS e imágenes). El HTML no se publica por privacidad de la empresa y del desarrollador. 
 Aquí las imágenes del sitio:
 <img width="1055" height="1040" alt="20261223_011246" src="https://github.com/user-attachments/assets/3fc42e1a-d3b6-47bb-945e-a37459b5318b" />
